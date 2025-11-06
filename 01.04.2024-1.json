@@ -1,0 +1,25 @@
+{
+    "name": "Miss Patty Greene",
+    "age": 42,
+    "address": {
+        "street": "Andre Cliffs",
+        "city": "Parkstown",
+        "state": "Mississippi",
+        "zip": "06497"
+    },
+    "contact": {
+        "phone": "001-299-906-3847x18992",
+        "servicePhone": "800893456"
+    },
+    "birthday": "1983-24-12",
+    "ip": "60.26.117.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Modern beautiful today central baby. System hold ago probably. Goal the dark good discover.\nSuch few family rich.\nInternational party toward. Room little three draw call bank.",
+        "bio": "I want along difficult she.\nResult American final light pay stand ground.\nRemember in price enjoy.\nElection thousand color. Go never itself however federal."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
