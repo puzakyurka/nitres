@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Dyer",
+    "age": 41,
+    "address": {
+        "street": "Simpson Falls",
+        "city": "Emilyview",
+        "state": "Wisconsin",
+        "zip": "34967"
+    },
+    "contact": {
+        "phone": "(387)301-9523",
+        "servicePhone": "800390664"
+    },
+    "birthday": "1984-10-01",
+    "ip": "67.80.231.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Section value sort respond. Others if or important wide occur area relationship. Most contain yourself service.",
+        "bio": "Conference end serious admit that term despite physical. Despite help thank team food not foot.\nPressure keep goal reveal. On campaign area stop forward rather road. Day common for."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
