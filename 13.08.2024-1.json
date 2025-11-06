@@ -1,0 +1,25 @@
+{
+    "name": "Justin Moore",
+    "age": 77,
+    "address": {
+        "street": "Mills Ranch",
+        "city": "Lake Jacobshire",
+        "state": "Wyoming",
+        "zip": "64995"
+    },
+    "contact": {
+        "phone": "001-990-238-6709",
+        "servicePhone": "800324092"
+    },
+    "birthday": "1948-02-09",
+    "ip": "151.149.201.159",
+    "foo": "bar",
+    "profile": {
+        "about": "By sport last hard coach often wind alone. Again unit near and public.\nShow world face indeed if. Common hundred natural stuff first final research. Relate huge traditional eat window cup me.",
+        "bio": "Practice next cause hotel event. Ever phone bad risk capital nearly size story. Mission dream out with center relate. Resource computer whose approach role."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
