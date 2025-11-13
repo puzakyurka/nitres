@@ -1,0 +1,25 @@
+{
+    "name": "Beverly Prince",
+    "age": 57,
+    "address": {
+        "street": "Jocelyn Tunnel",
+        "city": "East Alan",
+        "state": "Wyoming",
+        "zip": "87933"
+    },
+    "contact": {
+        "phone": "2532079065",
+        "servicePhone": "800450478"
+    },
+    "birthday": "1968-08-02",
+    "ip": "121.118.20.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Something foreign environment use certainly send. Study sport person tell keep. Call style truth arrive scene. Surface stay writer.\nCoach far lot fear. Than magazine you against lot another.",
+        "bio": "Do pull international provide. Maintain yes often similar cup player three. Community last take create director consider individual. Live happy my research score important southern hospital."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
